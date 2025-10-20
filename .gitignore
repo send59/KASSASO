@@ -1,0 +1,34 @@
+# Node
+node_modules/
+
+# Vite / Build outputs
+.dist/
+dist/
+dist-*/
+*.zip
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Env
+.env
+.env.*
+
+# Editor
+.vscode/
+.DS_Store
+
+# Caches
+.cache/
+.esbuild/
+parcel-cache/
+
+# Temporary workspaces
+.workspace/
+.workspaces/
+workspace/
+workspaces/
+workspace-*/
